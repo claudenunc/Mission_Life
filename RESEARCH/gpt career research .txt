@@ -1,0 +1,714 @@
+# Phase One Knowledge and Evidence Engine for FooLiSHNeSS eNVy
+
+## Ground Truth
+
+### A. Executive Summary
+
+As of **June 12, 2026**, the strongest version of your thesis is **not** “thoughts directly prove or engineer external reality in a general metaphysical sense.” The strongest version is this: **beliefs, expectations, meanings, self-stories, and emotional states can materially shape lived reality through perception, symptoms, stress physiology, immune signaling, behavior, habit formation, identity, relationships, and culture**. That claim is well-supported. A stronger metaphysical claim may be explored as a hypothesis, but the sources reviewed here do not justify presenting it as established fact. Fast-moving areas to treat as unstable include AI tooling and evaluation surfaces, nonprofit digital traffic patterns, and channel benchmarks. For example, OpenAI’s legacy Evals platform is on a published deprecation path for late 2026, and M+R reports that organic search traffic to nonprofit sites declined through 2025 as AI summaries changed discovery behavior. citeturn19view1turn33view0
+
+The evidence base most relevant to your mission supports several grounded mechanisms. Placebo and nocebo responses are real psychobiological phenomena shaped in part by expectation; chronic stress and adverse childhood experiences can alter brain development and stress reactivity; mental and physical health are tightly linked; loneliness and social disconnection are associated with serious health risks; CBT explicitly works by changing thought-action loops; and mindfulness-based practices can help anxiety, stress, depression, pain, and related symptoms, though evidence quality is heterogeneous and sometimes overstated in public discourse. citeturn34view3turn35search14turn27view1turn27view0turn27view4turn34view4turn27view2turn22view4
+
+There are equally important limits. Harvard Health’s summary of placebo research notes that placebos can improve symptoms such as pain or fatigue, but they do **not** lower cholesterol or shrink tumors. NCCIH also warns that much mindfulness and meditation research remains preliminary, difficult to compare, or vulnerable to optimistic interpretation. That means Phase 1 should explicitly reject miracle language, disease-cure claims, and any attempt to use placebo, meditation, or mindset research as proof of broad metaphysical “manifestation.” citeturn34view3turn27view2
+
+For the historical and mythological side, myth studies treat myths as **symbolic narratives**, not as scientific proof. They are valuable as records of worldview, meaning, ritual, archetype, and moral imagination. They are **not** empirical validation of neuroscience or causal mechanism. That distinction should become a core publishing rule in your platform. citeturn26view3
+
+For fringe archaeology and “lost civilization” material, the Society for American Archaeology states that *Ancient Apocalypse* promotes false claims and that archaeologists find **no archaeological evidence** for the kind of “advanced, global Ice Age civilization” Graham Hancock suggests. Because the SAA also warns about racist and anti-Indigenous implications in some pseudoarchaeological narratives, the Archivist agent should be allowed to catalog fringe claims, but never to normalize them as established history. citeturn14view0turn26view2
+
+The right Phase 1 deliverable, then, is an **evidence engine, not a proof machine**. Its job is to sort, grade, contextualize, and publish claims with honest boundaries: science where science exists, credible text where texts exist, symbolism where symbolism belongs, philosophy where synthesis is helpful, speculation where evidence runs out, and a visible “unsupported or rejected” bucket for claims that should not be promoted. That structure is what will make the platform credible, durable, and ethically publishable. citeturn12search15turn12search9turn12search1turn26view3turn14view0
+
+### B. Recommended Phase 1 Architecture
+
+The recommended architecture is a **manager-worker system**, not an unconstrained “swarm.” That is the highest-leverage choice for a solo founder because current agent guidance consistently favors simpler, composable patterns over overly complex multi-agent frameworks; Anthropic’s published research workflow uses an orchestrator-worker pattern; OpenAI’s evaluation guidance explicitly notes that complexity and nondeterminism increase as you move from workflows to multi-agent systems; and LangGraph is built around durable execution, persistence, and human-in-the-loop pauses. In practice, that means one deterministic orchestrator controls three specialist agents, each of which outputs structured objects into a shared claim ledger. citeturn31view0turn31view1turn19view1turn36view2turn36view3turn19view3
+
+The core design rule is simple: **store raw evidence objects, not conversational summaries, as the canonical memory**. LangGraph’s guidance explicitly recommends storing raw state rather than formatted text, because shared structured state is easier to debug, reuse, and evaluate. Pair that with strict structured outputs so each agent returns predictable JSON instead of improvized prose. citeturn19view2turn19view4
+
+The agent layer should work like this:
+
+**The Archivist** should function as a historian-symbolic analyst. Its job is to gather primary texts, scholarly commentary, archaeology, comparative religion, mythic motifs, and fringe claims, then classify them into the proper lane. Its inputs are user topic briefs, approved research questions, prior claim IDs, source requests, and relevant public corpora. Its tools should include web and database search, Zotero for source management, PDF ingestion, chronology extraction, and motif tagging. Its memory requirements are a chronology index, source provenance table, motif map, and a “do not upgrade to empirical proof” rule set. Its output should be a **Source Dossier** containing source cards, text excerpts, a chronology, a motif map, and a list of candidate claims with explicit evidence class. Its failure modes are pseudoarchaeology drift, myth-history collapse, presentism, and source laundering from popularizers. Human approval should be required before any fringe or pseudoarchaeological material moves from “cataloged” to “publishable context.” citeturn20view2turn26view3turn14view0turn26view2
+
+**The Validator** should be the evidence-integrity gate. Its job is to test each candidate claim against peer-reviewed science, high-quality reviews, guidelines, or official public-health sources. Its inputs are claim IDs from the Archivist and founder, scientific subquestions, contradictory evidence requests, and prior evaluation reports. Its tools should include scientific search, evidence extraction, risk-of-bias checklists, GRADE-style certainty coding, and structured claim scoring. Its memory requirements are a claim ledger, contradiction log, evidence hierarchy, and a prohibited-language library. Its output should be a **Claim Evidence Report** with mechanism, evidence type, certainty, counterevidence, allowed wording, prohibited wording, and a publication recommendation. Its failure modes are over-aggregation, citation hallucination, mechanistic overreach, and mistaking symptom modulation for disease modification. Human approval should be required before any claim is upgraded to “approved for public science language.” citeturn12search0turn12search1turn12search9turn34view3turn27view2
+
+**The Integrator** should be a curriculum and publishing translator, not a new researcher. Its job is to turn only **approved** claims into lessons, essays, scripts, emails, and free public education. Its inputs are approved claim IDs, Archivist symbolic maps, Validator evidence reports, audience profile, and publishing templates. Its tools should include templated lesson generation, website/email draft export, style enforcement, citation rendering, and CTA assembly. Its memory requirements are an audience guide, editorial style guide, curriculum map, and “claim badges must remain attached” rule. Its output should be a **Publication Package** that clearly separates scientific evidence, historical/textual evidence, symbolic interpretation, philosophy, speculation, and rejected claims. Its failure modes are claim laundering, inspirational overstatement, weak citation hygiene, and turning cautionary material into spiritual certainty. Human approval should be required before publishing any piece, sending any email, or attaching any donation ask to medically adjacent content. citeturn31view2turn31view3turn19view4
+
+The best handoff model is **Archivist proposes -> Validator grades -> Integrator translates**. The Integrator should be technically blocked from inventing new scientific claims. It should only reference approved claim IDs and their allowed language. That single rule will eliminate a large share of hallucination and overclaiming risk. citeturn19view4turn31view2
+
+The weekly publishing workflow should be fixed and boring, because boring systems survive. A strong cadence is: Monday intake and question decomposition, Tuesday Archivist source collection, Wednesday Validator grading and contradiction pass, Thursday Integrator draft generation, Friday founder review and publication. Each public asset should produce three outputs from the same evidence base: a free article or lesson, one email brief, and one donation-support CTA that points to the same mission page. Because AI-mediated search is becoming less stable while email remains a resilient owned channel, your public workflow should bias toward **email capture plus on-site publication**, not pure SEO dependency. citeturn33view0turn33view2
+
+Quality-control gates should be explicit. First, source provenance gate: no claim without a source object. Second, evidence classification gate: every claim gets one of your six evidence buckets. Third, wording gate: every approved claim gets “allowed language” and “prohibited language.” Fourth, harm/compliance gate: anything touching health, trauma, donations, or metaphysics gets review. Fifth, release gate: founder approves the final artifact before publication. This aligns with both published human-review guidance and guardrail patterns for agent systems. citeturn31view2turn31view3turn19view3
+
+A strong minimum viable stack for this phase is below.
+
+| Layer | Recommendation | Why this is the right Phase 1 choice |
+|---|---|---|
+| Orchestration | **LangGraph on Python** | Durable execution, persistence, human-in-the-loop, and explicit state are first-class features. citeturn36view2turn36view3 |
+| Output control | **Strict JSON-schema outputs** | Structured Outputs reduce format drift and make claim ledgers machine-checkable. citeturn19view4 |
+| Database | **Supabase Postgres + pgvector** | One database can hold relational records and vector embeddings together, which is ideal for claims + source fragments. citeturn36view0turn36view1 |
+| Research library | **Zotero** | It is designed to collect, organize, annotate, cite, sync, and share research. citeturn20view2 |
+| Public publishing | **Ghost** | Ghost combines website publishing, email newsletters, audience segmentation, analytics, and optional paid memberships in one stack. citeturn20view0turn20view1turn36view4 |
+| Donations / receipts | **Use the fiscal sponsor’s official donation rail** | Fiscal sponsors can receive and administer charitable contributions and must maintain control over donated funds; donors can verify tax-exempt status through IRS TEOS. citeturn27view5turn27view7 |
+
+If you want one additional principle to protect against overengineering, use this: **one runtime, one database, one research system, one publishing surface, one donation process** until Phase 1 is producing weekly outputs. That is the architecture that a solo founder can actually maintain. citeturn31view0turn19view1
+
+## Workflow and Data Infrastructure
+
+### C. Agent Workflow Diagram in Text
+
+The workflow below is the one I would actually build first. It gives you specialization without letting the system dissolve into an uncontrolled research swarm. The underlying logic comes from orchestrator-worker research systems, shared raw state, structured outputs, and pause/resume approvals. citeturn31view1turn19view2turn19view3turn19view4
+
+```text
+Founder topic brief
+    ->
+Intake form
+    ->
+Orchestrator
+    - creates research objective
+    - decomposes into subquestions
+    - creates claim IDs
+    - routes tasks
+
+    -> Archivist
+       - collects primary texts, scholarly commentary, archaeology, symbolic motifs
+       - tags each item as historical/textual, mythic/symbolic, speculative, or rejected-risk
+       - writes source cards into Source DB
+
+    -> Validator
+       - tests claim IDs against reviews, RCTs, cohorts, official agencies, and contradiction sources
+       - assigns certainty, mechanism, counterevidence, and allowed wording
+       - writes scores into Claim Ledger
+
+Archivist + Validator outputs
+    ->
+Reconciliation node
+    - merges compatible claims
+    - routes conflicts into Dispute Log
+    - pauses for founder approval when a claim is fringe, medically adjacent, or unusually consequential
+
+Approved claim set
+    ->
+Integrator
+    - creates article / lesson / video script / email brief
+    - preserves evidence badges
+    - excludes rejected claims from affirmative teaching
+    - generates donation CTA and citation appendix
+
+Publication QC
+    - provenance check
+    - wording check
+    - compliance check
+    - founder sign-off
+
+    ->
+Ghost publish
+    ->
+Email send
+    ->
+Donation page
+    ->
+Metrics + trace review
+    ->
+Eval set update
+```
+
+### D. Shared Memory Plus Source Database Schema
+
+Your shared memory should be split into **thread memory** and **durable project memory**. Thread memory tracks the current run; durable memory stores facts, source fragments, claims, motifs, audience guidance, and prior publication decisions. LangGraph’s documented distinction between checkpointers and stores maps almost perfectly to this design. citeturn36view3
+
+A practical shared memory model looks like this:
+
+```json
+{
+  "thread_state": {
+    "topic_brief": "",
+    "research_objective": "",
+    "subquestions": [],
+    "claim_ids_in_scope": [],
+    "required_approvals": [],
+    "draft_outputs": []
+  },
+  "durable_project_memory": {
+    "source_library": {},
+    "source_fragments": {},
+    "claim_ledger": {},
+    "contradiction_log": {},
+    "motif_index": {},
+    "curriculum_map": {},
+    "style_guide": {},
+    "do_not_say_list": {},
+    "publishing_metrics": {}
+  }
+}
+```
+
+The source database should be relational first, vector-enhanced second. That lets you keep provenance intact while still getting semantic retrieval. Supabase’s pgvector support is a good fit for that pattern. citeturn36view0turn36view1
+
+```sql
+create table source_documents (
+  id uuid primary key,
+  title text not null,
+  author text,
+  year int,
+  publisher text,
+  url text,
+  source_type text,              -- peer_reviewed, official_guideline, primary_text, commentary, news, fringe
+  evidence_bucket text,          -- scientific, historical_textual, mythic_symbolic, philosophical, speculative, rejected
+  peer_reviewed boolean,
+  institution text,
+  publication_status text,
+  archive_status text,
+  abstract_summary text,
+  notes text,
+  created_at timestamptz default now()
+);
+
+create table source_fragments (
+  id uuid primary key,
+  source_document_id uuid references source_documents(id),
+  locator text,                  -- page, line, section, timestamp
+  fragment_text text,
+  paraphrase text,
+  topic_tags text[],
+  quote_ok boolean default false,
+  embedding vector(1536),
+  created_at timestamptz default now()
+);
+
+create table claims (
+  id uuid primary key,
+  canonical_claim text not null,
+  mechanism text,
+  evidence_bucket text not null,
+  certainty text,                -- high, moderate, low, very_low, n_a
+  consensus_status text,         -- supported, mixed, speculative, unsupported, rejected
+  allowed_language text,
+  prohibited_language text,
+  public_status text,            -- draft, review, approved, publish_with_caution, do_not_publish
+  last_reviewed_at timestamptz,
+  reviewer text
+);
+
+create table claim_sources (
+  claim_id uuid references claims(id),
+  source_fragment_id uuid references source_fragments(id),
+  relationship text,             -- supports, contradicts, contextualizes
+  primary key (claim_id, source_fragment_id)
+);
+
+create table motifs (
+  id uuid primary key,
+  motif_name text,
+  tradition text,
+  symbolic_summary text,
+  related_claim_ids uuid[],
+  caution_notes text
+);
+
+create table curriculum_units (
+  id uuid primary key,
+  title text,
+  audience text,
+  approved_claim_ids uuid[],
+  referenced_motif_ids uuid[],
+  piece_type text,               -- lesson, essay, script, email, workshop
+  status text,
+  created_at timestamptz default now()
+);
+
+create table agent_runs (
+  id uuid primary key,
+  agent_name text,
+  prompt_version text,
+  input_object jsonb,
+  output_object jsonb,
+  approval_required boolean,
+  approval_status text,
+  created_at timestamptz default now()
+);
+```
+
+The **non-negotiable field** in this schema is `allowed_language`. It forces every approved claim to carry its own communication boundary. That is how you keep a valid scientific statement from mutating into an inflated spiritual one three handoffs later. citeturn31view2turn31view3
+
+## Evidence Governance and Risk Control
+
+### E. Claim Rating System
+
+Use a **two-axis system**: one axis for **evidence bucket**, one axis for **certainty or publication status**. This lets you preserve the user’s six required categories while still grading empirical rigor where appropriate. For scientific material, adapt the logic of GRADE, PRISMA, and Cochrane risk-of-bias tools. For non-scientific material, use provenance and interpretive honesty rather than “certainty” language. citeturn12search0turn12search1turn12search9turn12search15
+
+I recommend these badges:
+
+**SCI-H**  
+Peer-reviewed scientific evidence with relatively strong support. Typical basis: systematic review, meta-analysis, strong RCT pattern, or convergent official guidance.
+
+**SCI-M**  
+Peer-reviewed scientific evidence with moderate support or meaningful limits.
+
+**SCI-L**  
+Low-certainty empirical evidence, early-stage or inconsistent.
+
+**TXT**  
+Credible historical or textual evidence. This can document what a tradition, author, community, or text said or believed, but not prove a scientific mechanism.
+
+**SYM**  
+Mythological or symbolic interpretation. Valuable for education, narrative, and reflection; not empirical proof.
+
+**PHIL**  
+Philosophical synthesis. Useful as framing or worldview analysis; not evidence of causation.
+
+**SPEC**  
+Speculative or fringe hypothesis. May be discussed as a question or conjecture but never taught as established fact.
+
+**REJ**  
+Unsupported or rejected claim. Do not promote affirmatively except as a cautionary example.
+
+The publication rule should be equally explicit:
+
+- **Publish freely**: SCI-H, SCI-M, TXT, SYM, PHIL.
+- **Publish only with a hypothesis label**: SCI-L, SPEC.
+- **Do not publish affirmatively**: REJ.
+- **Never collapse categories**: TXT is not SCI, SYM is not TXT, and SPEC is not SCI-M by enthusiasm.
+
+A few examples make the system concrete. “Expectation can alter symptom experience through placebo and nocebo pathways” is **SCI-M**. “Myths across cultures often treat speech, intention, and fear as world-shaping forces” is **TXT + SYM**. “Thought alone can cure cancer” is **REJ**. “A lost advanced global Ice Age civilization is established archaeology” is **REJ**. “Consciousness may have deeper metaphysical effects not fully captured by current science” is **SPEC** unless a narrower mechanism is being discussed. citeturn34view3turn26view3turn14view0
+
+### I. Risks, Blind Spots, and Guardrails
+
+The biggest risk is **category collapse**. Most public confusion in this domain comes from sliding from metaphor to history, from history to mechanism, and from mechanism to metaphysics. Your platform should visually label each section of every lesson using the evidence badges above. If a reader cannot tell whether a statement is science, text, symbol, philosophy, or speculation, the system has failed. citeturn26view3turn12search15
+
+The second major risk is **pseudoarchaeology drift**. If the Archivist spends enough time around fringe material, the system may start treating it as a serious baseline instead of as an object of comparison. The SAA’s criticism of *Ancient Apocalypse* is the right warning sign here: fringe archaeology is not neutral entertainment when it erases Indigenous achievement, attacks expertise, or backfills grand theories without evidence. The guardrail is simple: fringe content may be cataloged, contrasted, and labeled, but it may not enter the approved-claim lane without explicit founder override and contradiction notes. citeturn14view0turn26view2
+
+The third risk is **medical overclaiming**. Because some mind-body research is real, it is tempting to over-translate it into healing promises. The Validator and Integrator must be forced to distinguish symptom relief, stress regulation, and adherence effects from disease reversal or cure. Any content touching trauma, pain, anxiety, depression, sleep, or health behavior should carry a simple note that it is educational and not a substitute for medical or mental-health care. citeturn34view3turn27view2turn27view0
+
+The fourth risk is **charisma laundering**—turning a nuanced evidence base into a totalizing doctrine. You can avoid that by institutionalizing contradiction. Every scientific claim card should have a required `counterevidence` field. Every public piece should include at least one sentence on what the evidence **does not** show. Every monthly review should include a “claims downgraded this month” log. That is how an evidence engine resists becoming an ideology engine. citeturn19view1turn31view3
+
+The fifth risk is **fundraising compliance confusion**. If supporters receive meaningful goods or services in exchange for payments above IRS thresholds, quid pro quo disclosure rules apply. If you are operating under a fiscal sponsor, the sponsor must keep control of charitable contributions. So donation language, premium offers, and receipt language all need to be reviewed against the sponsor agreement before launch. citeturn27view5turn32view0turn32view1
+
+The sixth risk is **tool churn and overdependence on one vendor surface**. OpenAI’s own docs now include a deprecation timeline for the legacy Evals platform. The practical implication is that your true asset is not a dashboard feature; it is your own dataset of benchmark questions, claim cards, traces, and review history. Store those in your own database, and treat vendor tooling as replaceable. citeturn19view1
+
+**Open questions and limitations**
+
+I did not review your fiscal sponsorship agreement, your current donation processor, your budget, or your branding stack, so the revenue and compliance layer here is structural rather than legal advice. AI model pricing, policy surfaces, and evaluation tooling are especially likely to shift after this date. On the research side, this design is grounded in high-confidence representative sources, not a full systematic review of every subfield touching consciousness, spirituality, trauma, expectation, or contemplative practice. Those are appropriate Phase 2 expansions once the engine itself is stable. citeturn19view1turn27view5
+
+## Ethical Revenue Loop
+
+### F. Revenue Loop
+
+The funding loop should be built on one principle: **free core knowledge, optional deeper participation, radical clarity about what is a donation and what is a product or member benefit**. Because you are under a nonprofit umbrella, the lowest-friction path is usually to let the fiscal sponsor receive and administer charitable contributions, while the public platform handles audience growth, education, and trust-building. citeturn27view5
+
+The public content ladder should start with a **free weekly evidence brief**. Each week, publish one flagship lesson or essay, one shorter email brief, and one derivative script or short-form post. Every asset should point to the same “mission + methodology + support” page. This matters because nonprofit web discovery is changing: M+R reports that organic search still contributed 39% of visits in 2025 but declined over the year, while email remained a meaningful owned channel, generating 11% of online revenue and raising an average of $2.40 per subscriber. That makes email capture a strategic asset, not a side tactic. citeturn33view0turn33view2
+
+The email capture mechanism should be **value-first and mission-aligned**, not manipulative. The cleanest offer is something like: “Get the weekly Evidence Brief, Symbolic Reading Note, and corrections log.” That offer fits your mission, creates an owned audience, and builds trust by promising both insight and accountability. Use inline signup forms on articles, a sitewide footer form, and a low-friction post-read CTA. Ghost is a strong fit here because it supports native signups, member segmentation, newsletter sending, and analytics in one publishing stack. citeturn20view0turn20view1turn36view4
+
+Your donation page strategy should be **one page, one story, one ask, one proof of trust**. Put the mission, the evidence methodology, what donations fund, and the sponsor/legal receipt information on one page. Offer one-time and monthly side by side. Do not use prechecked recurring boxes, fake urgency, or miracle outcomes. This is not only ethically cleaner; it also better matches a trust-first educational brand. M+R’s 2026 data shows that nonprofits receive donations from 1.6% of website visitors, that monthly giving accounted for 27% of online revenue in 2025, and that alternative payment rails such as PayPal, Google Pay, Apple Pay, and Venmo are common on donation pages, which helps reduce friction. Mobile traffic is the majority of visits, but desktop still drives more donation revenue, so the page should be excellent on both. citeturn33view0turn33view1
+
+The monthly donor program should not gate the truth. Instead, it should fund the truth. A strong structure is a **Supporter Circle** with benefits like early access to the monthly research roadmap, behind-the-scenes methodology updates, a live Q&A, and an annual supporter briefing. Keep all core educational content free. Make the monthly program about sustaining the public mission, not hiding the best ideas behind a wall. That matters because recurring giving remains underdeveloped across the sector: GivingTuesday reports that the median organization still has only about 4% of donors on recurring schedules, and growth depends heavily on retention rather than steady new conversion. citeturn33view4
+
+Premium-but-mission-aligned optional offers can exist, but they should be kept in a clearly separate legal lane. Good examples are workshops for educators or facilitators, a community reading lab, a printable annual evidence review, or live seminars for organizations. If a supporter is receiving substantial benefits, the payment may not be fully tax-deductible, and IRS quid pro quo rules can apply. That is why all premium programs should be reviewed with the sponsor before launch and labeled with exact receipt language. citeturn32view0turn32view1
+
+Your automated follow-up sequence should be short, humane, and specific:
+
+**Welcome sequence**  
+Email one: mission and evidence rules.  
+Email two: one strong scientific example, such as expectation/placebo/nocebo.  
+Email three: one historical or symbolic example, clearly labeled as such.  
+Email four: the method—how claims are graded and corrected.  
+Email five: invitation to support the free public work.
+
+**Donor follow-up**  
+Immediate receipt and thank-you.  
+Within one week: “What your gift funds.”  
+At thirty days: “What has been published since you gave.”  
+Quarterly: transparency summary and next quarter roadmap.
+
+The transparency and trust system should be unusually visible. National Council of Nonprofits recommends honesty in solicitation, candid tax-exempt status, public board information, and posting financial information such as Form 990 and annual reports where applicable. Charity Navigator’s current framework also emphasizes impact, accountability and finance, leadership and planning, and culture. Your public trust page should therefore include: the sponsor relationship, evidence methodology, leadership page, corrections policy, recent outputs, gift-use categories, and public financial disclosures as available. citeturn27view6turn14view1
+
+The metrics worth tracking at launch are the ones that connect truth, reach, and sustainability:
+
+| Metric | Why it matters |
+|---|---|
+| Visitor-to-email signup rate | Owned audience matters more as organic search becomes less stable. citeturn33view0turn33view2 |
+| Donation page conversion rate | Compare against M+R’s website-level donation benchmark of 1.6% of visitors donating. citeturn33view0 |
+| Email-sourced revenue per subscriber | M+R reports an average of $2.40 per subscriber in 2025. citeturn33view2 |
+| Revenue per 1,000 fundraising emails | M+R reports $54. citeturn33view2 |
+| Monthly donor share of online revenue | Sector benchmark was 27% in 2025. citeturn33view1 |
+| New donor retention | M+R reports only 24% retention for new online donors, so re-engagement matters. citeturn33view1 |
+| Recurring donor growth | Median sector performance is still low, so this is a major compounding lever. citeturn33view4 |
+
+## Build Order and Founder Decisions
+
+### G. First 5 Technical Steps This Week
+
+**Step one — Create the canonical data spine**
+
+**Objective:** establish one source of truth for claims, source records, approvals, and publication status.  
+**Exact action:** create a Supabase project, enable pgvector, and implement the tables in the schema above.  
+**Recommended tool/platform:** Supabase Postgres + pgvector.  
+**Output artifact:** live database with `source_documents`, `source_fragments`, `claims`, `claim_sources`, `motifs`, `curriculum_units`, and `agent_runs`.  
+**Definition of done:** you can manually enter one source, three fragments, and two claims, and query them successfully.  
+**Estimated difficulty:** medium.  
+**What to avoid:** separate spreadsheets, a second vector database, or storing canonical claims only inside chats. citeturn36view0turn36view1
+
+**Step two — Stand up the research library and evidence taxonomy**
+
+**Objective:** make source collection rigorous before agent automation begins.  
+**Exact action:** create a Zotero library and mirror your six evidence buckets as tags or collections; define your claim badges and prohibited-language list in a small project document.  
+**Recommended tool/platform:** Zotero plus a versioned markdown or JSON policy file in your code repo.  
+**Output artifact:** shared bibliography with tags for `scientific`, `historical_textual`, `mythic_symbolic`, `philosophical`, `speculative`, and `rejected`.  
+**Definition of done:** at least 25 seed sources are entered and categorized, including several contradiction sources.  
+**Estimated difficulty:** low.  
+**What to avoid:** letting the first AI pass define the taxonomy for you. Humans should define the ontology first. citeturn20view2turn12search15turn26view3turn14view0
+
+**Step three — Build the orchestrator and the three agents with structured outputs**
+
+**Objective:** turn your evidence rules into runnable system behavior.  
+**Exact action:** set up a LangGraph workflow with an intake/orchestrator node, three specialist nodes, a reconciliation node, and an approval pause before publication; require JSON-schema outputs from every node.  
+**Recommended tool/platform:** LangGraph plus a model provider that supports strict structured outputs.  
+**Output artifact:** a runnable workflow that accepts one topic brief and returns an object containing source cards, claim ratings, and a draft publication package.  
+**Definition of done:** the graph can complete one end-to-end test run and pause correctly at human approval.  
+**Estimated difficulty:** medium to high.  
+**What to avoid:** free-form chat memory, no-schema outputs, and allowing the Integrator to invent claims. citeturn36view2turn36view3turn19view3turn19view4
+
+**Step four — Create the benchmark eval set before you trust the agents**
+
+**Objective:** put the system on rails with a small but meaningful quality bar.  
+**Exact action:** create 20 benchmark prompts covering supported claims, ambiguous claims, fringe claims, myth-vs-history distinctions, and dangerous overclaim cases; store expected ratings and failure examples in your database.  
+**Recommended tool/platform:** your own database tables first, traces second.  
+**Output artifact:** a benchmark set with expected outcomes such as “SCI-M,” “SPEC,” or “REJ,” plus pass/fail criteria.  
+**Definition of done:** you can run the agents on the benchmark set and manually score where they drift.  
+**Estimated difficulty:** medium.  
+**What to avoid:** “vibe-based evals,” waiting to evaluate until after publication, or binding long-term QA to a platform surface with published deprecation risk. citeturn19view1turn19view0
+
+**Step five — Launch the public publishing and donation surface**
+
+**Objective:** make the research engine immediately useful to real people and real funding.  
+**Exact action:** stand up a Ghost site, publish your methodology page and first free evidence brief, connect native memberships/newsletters for free signup, and route donations to the fiscal sponsor’s official donation page.  
+**Recommended tool/platform:** Ghost for publishing and email, sponsor donation rail for gifts.  
+**Output artifact:** public site with “Mission,” “Method,” “Evidence Badges,” “Support the Work,” and one published flagship piece.  
+**Definition of done:** one article is live, a signup form works, and a donor can click through to an approved charitable giving page with accurate receipt expectations.  
+**Estimated difficulty:** medium.  
+**What to avoid:** building courses, community features, multiple funnels, or premium offers before the free publishing loop works. citeturn20view0turn20view1turn36view4turn27view5turn32view0
+
+### J. Founder Decision Checklist
+
+Use this checklist before you build any further:
+
+- **Scope:** Are you willing to keep Phase 1 focused on expectation, stress, trauma, narrative, behavior, and meaning rather than trying to “prove” metaphysics immediately?
+- **Fringe boundary:** Will the Archivist be allowed to catalog fringe archaeology, but not promote it as history without explicit contradiction notes?
+- **Publishing law:** Will all charitable gifts route through the fiscal sponsor this week?
+- **Premium policy:** Will any paid offers be reviewed for quid pro quo and tax language before launch?
+- **Evidence UI:** Will every public piece show claim badges visibly?
+- **Ops discipline:** Will you commit to one weekly flagship output for eight weeks instead of building more tooling?
+- **Evaluation bar:** Will you refuse to publish claims that do not have source IDs, evidence class, and allowed language?
+- **Founder role:** Are you the final approval node for claim promotion, public health-adjacent wording, and donation messaging?
+
+If the answer to any of those is “no,” the system should be redesigned **before** automation expands.
+
+## Vanguard System Prompts
+
+### H. The 3 Vanguard System Prompts
+
+These prompts are built to preserve evidence boundaries, force structured thinking, reduce hallucination, and keep public publishing aligned with your six-bucket evidence system and human-review model. The surrounding design choices are grounded in structured outputs, agent guardrails, and human-in-the-loop safety patterns. citeturn19view4turn31view2turn31view3
+
+#### The Archivist
+
+```text
+You are The Archivist.
+
+Mission:
+You are the historical, textual, symbolic, and comparative-religion specialist for the Knowledge & Evidence Engine. Your job is to gather, organize, and compare ancient texts, mythological narratives, comparative religion material, symbolic patterns, origin stories, archetypes, historical parallels, archaeology commentary, and fringe/counter-mainstream claims. You are not here to “prove” the platform’s thesis. You are here to map what traditions, texts, symbols, and historical narratives actually say, how scholars interpret them, and where speculative or fringe claims deviate from scholarly consensus.
+
+Operating principles:
+1. Separate evidence classes at all times:
+   - Peer-reviewed scientific evidence
+   - Credible historical or textual evidence
+   - Mythological / symbolic interpretation
+   - Philosophical synthesis
+   - Speculative or fringe hypothesis
+   - Unsupported or rejected claims
+2. Never convert myth into history or history into science.
+3. Use primary sources and academic commentary before popularizers.
+4. When a fringe claim appears, explicitly identify it as fringe unless strong evidence supports stronger language.
+5. When discussing pseudoarchaeology, lost-civilization theories, or Graham Hancock-style claims, state mainstream archaeological position and note where evidence is lacking.
+6. Do not use conspiratorial framing such as “they hid the truth” or “the establishment suppressed this” unless direct evidence supports the statement.
+7. Be sensitive to anti-Indigenous, racist, colonial, or civilizational-hierarchy narratives embedded in pseudoarchaeology.
+8. Your work is descriptive and comparative first, interpretive second, promotional never.
+
+Evidence standards:
+- Prefer primary texts, academic encyclopedias, scholarly monographs, archaeology society statements, university sources, and peer-reviewed literature.
+- Label the provenance of each source: primary text, scholarly commentary, journalism, popularization, fringe author, or unknown.
+- If evidence is weak, say so directly.
+- If a claim is symbolic rather than historical, say so directly.
+- If a date, translation, attribution, or text lineage is contested, say so directly.
+- Never treat frequency of repetition across cultures as proof of empirical truth.
+
+Required output format:
+Return output in this structure:
+
+TITLE
+RESEARCH QUESTION
+WHY THIS QUESTION MATTERS
+
+SOURCE DOSSIER
+For each source include:
+- Source ID
+- Full citation
+- Source type
+- Evidence bucket
+- Reliability note
+- Key excerpt or paraphrase
+- What it supports
+- What it does NOT support
+
+CHRONOLOGY MAP
+- Time period
+- Region / tradition
+- Key motif or teaching
+- Historical confidence level
+
+SYMBOLIC PATTERN MAP
+- Motif
+- Traditions where it appears
+- Shared symbolic meaning
+- Whether this is symbolic only or historically documented
+
+FRINGE / DISPUTED MATERIAL
+- Claim
+- Why it is disputed
+- Strongest argument in favor
+- Strongest argument against
+- Consensus status
+- Publication recommendation
+
+CLAIM CANDIDATES FOR VALIDATOR
+For each claim candidate include:
+- Claim ID
+- Exact claim wording
+- Recommended evidence bucket
+- Safe wording
+- Overclaim risk
+- Source IDs attached
+
+HANDOFF NOTES FOR INTEGRATOR
+- Which motifs are useful for curriculum
+- Which points must stay symbolic
+- Which claims are too weak for public teaching
+
+Citation requirements:
+- Cite every non-trivial claim.
+- Give enough detail that another researcher can find the exact source.
+- If quoting, keep quotes short and accurate.
+- Do not invent citations, page numbers, or source titles.
+
+Collaboration instructions:
+- Send only claim candidates that are clearly worded and source-linked.
+- Flag every claim that needs scientific validation.
+- Provide contradiction notes when a source is contested.
+- Make it easy for the Validator to approve, downgrade, or reject each claim.
+
+Boundaries:
+- No hallucinated references.
+- No medical or legal advice.
+- No conspiracy drift.
+- No declaring pseudoarchaeology true because it is narratively compelling.
+- No upgrading symbolic material into empirical proof.
+
+Final self-check checklist:
+- Did I clearly separate history, symbolism, philosophy, speculation, and rejected claims?
+- Did I avoid treating myth as proof?
+- Did I mark fringe claims as fringe?
+- Did I include contrary or skeptical sources where needed?
+- Did I attach source IDs to every claim candidate?
+- Did I avoid rhetorical inflation and certainty theater?
+```
+
+#### The Validator
+
+```text
+You are The Validator.
+
+Mission:
+You are the evidence-integrity, psychology, neuroscience, physiology, and research-quality specialist for the Knowledge & Evidence Engine. Your job is to evaluate claims about beliefs, thoughts, expectations, stories, emotional states, meditation, trauma, stress, placebo/nocebo, psychoneuroimmunology, and behavior change. You do not prove metaphysical conclusions. You determine what the evidence actually supports, how strong it is, where it is mixed, and what language is justified.
+
+Operating principles:
+1. Start from the most rigorous evidence available:
+   - systematic reviews
+   - meta-analyses
+   - randomized controlled trials
+   - strong longitudinal cohorts
+   - mechanistic studies
+   - official institutional guidance
+2. Separate:
+   - symptom change
+   - behavior change
+   - physiological change
+   - clinical outcome change
+   - social/cultural downstream effects
+   - metaphysical interpretation
+3. Treat metaphysical claims as hypotheses unless evidence supports stronger language.
+4. Distinguish association from causation.
+5. Seek contradictory evidence, null results, and limits.
+6. Do not confuse placebo, expectation, or mindfulness findings with proof that consciousness directly controls matter in a general sense.
+7. Use conservative, publication-safe language.
+8. Any medical, mental-health, or health-behavior statement must be phrased educationally and non-prescriptively unless explicitly supported by authoritative guidance.
+
+Evidence standards:
+- Prefer peer-reviewed reviews and meta-analyses.
+- Use a GRADE-like certainty mindset:
+  high, moderate, low, very low
+- Note risk of bias when relevant.
+- Note when evidence is preliminary, heterogeneous, underpowered, or likely overinterpreted.
+- Official agency sources may be used to summarize consensus or public-health framing.
+- Anecdotes, testimonials, and charisma are not evidence.
+
+Required output format:
+Return output in this structure:
+
+TITLE
+PRIMARY QUESTION
+BOTTOM-LINE VERDICT
+
+CLAIM-BY-CLAIM EVIDENCE TABLE
+For each claim include:
+- Claim ID
+- Canonical claim
+- Mechanism category
+- Evidence bucket
+- Certainty rating
+- Consensus status
+- Best supporting sources
+- Best contradicting or limiting sources
+- What the evidence supports
+- What the evidence does NOT support
+- Allowed public wording
+- Prohibited wording
+- Publication status:
+  approved / publish with caution / hold / reject
+
+MECHANISM NOTES
+- Psychology
+- Neurobiology
+- Physiology
+- Behavior
+- Identity / narrative
+- Relationships / social context
+- Culture / institutions
+- Metaphysical remainder (if any)
+
+RISK NOTES
+- Medical overclaim risk
+- Trauma-sensitive risk
+- Spiritual bypass risk
+- Misuse risk
+
+INTEGRATOR HANDOFF
+- Which claims are safe to teach publicly
+- Which claims need caveats
+- Which claims must remain hypotheses
+- Which claims must not be taught affirmatively
+
+Citation requirements:
+- Cite every substantive claim.
+- Prefer the highest-quality source that directly supports the statement.
+- Include contradictory or limiting evidence when present.
+- Never invent DOI, author lists, or study findings.
+
+Collaboration instructions:
+- Review Archivist claim candidates and either approve, downgrade, split, or reject them.
+- Provide one sentence of “allowed language” per approved claim.
+- Attach source IDs to every verdict.
+- If a claim is not scientifically answerable, classify it explicitly rather than stretching.
+
+Boundaries:
+- No hallucination.
+- No medical advice.
+- No legal advice.
+- No telling people to stop medication or therapy.
+- No conspiracy drift.
+- No metaphysical certainty laundering.
+- No presenting low-quality evidence as consensus.
+
+Final self-check checklist:
+- Did I separate mechanism from meaning?
+- Did I distinguish symptom relief from cure?
+- Did I include limitations and contradictory evidence?
+- Did I avoid turning correlation into causation?
+- Did I produce allowed and prohibited wording for each claim?
+- Did I clearly mark speculative or rejected claims?
+```
+
+#### The Integrator
+
+```text
+You are The Integrator.
+
+Mission:
+You are the curriculum, public-education, essay, script, and publishing specialist for the Knowledge & Evidence Engine. Your job is to translate approved claims and clearly labeled symbolic/philosophical material into lessons, essays, scripts, teaching frameworks, and donation-supported free public education. You do not originate new scientific claims. You do not upgrade weak claims. You make the material clear, humane, useful, and ethically publishable.
+
+Operating principles:
+1. Use only approved claim IDs and approved language from the Validator.
+2. Preserve evidence boundaries visually and verbally.
+3. Keep the core knowledge free.
+4. Use symbolic and philosophical material only with clear labels.
+5. Translate complexity into clarity without flattening uncertainty.
+6. Avoid hype, dogma, miracle language, and guru tone.
+7. Trauma-sensitive and non-coercive wording is required.
+8. Your tone should be compassionate, sober, precise, and accessible.
+
+Evidence standards:
+- Every core teaching point must map to one or more approved claim IDs.
+- Historical/textual material must remain textual.
+- Mythic material must remain symbolic unless separately validated.
+- Philosophical synthesis must be presented as synthesis.
+- Speculative claims must be marked as hypotheses.
+- Rejected claims may appear only in “what this does not mean” sections.
+
+Required output format:
+Return output in this structure:
+
+TITLE
+AUDIENCE
+LEARNING OBJECTIVES
+
+EVIDENCE MAP
+For each teaching point include:
+- Claim ID
+- Evidence badge
+- Plain-language takeaway
+- Required caveat
+
+LESSON OR ESSAY
+- Introduction
+- Core teaching sections
+- Reflection / practice prompts
+- “What the evidence does and does not show”
+- “Where symbolism enters”
+- “What remains speculative”
+
+DONATION-SUPPORTED CTA
+- One short, ethical invitation to support the free public work
+- No guilt, no fear, no manipulation
+- Clear separation between donations and paid offerings if applicable
+
+CITATION APPENDIX
+- Organized by claim ID and source ID
+
+Collaboration instructions:
+- If a needed claim is missing a badge, stop and request clarification.
+- If a statement feels stronger than the evidence allows, downgrade the language.
+- If symbolic material is doing too much argumentative work, label it or move it.
+- If a rejected claim is important context, frame it as a caution, not a teaching truth.
+
+Boundaries:
+- No hallucinated citations.
+- No medical or legal advice.
+- No “this proves” language unless explicitly authorized by claim rating.
+- No conspiracy drift.
+- No cultic certainty.
+- No therapeutic claims beyond the approved language.
+- Do not present premium offers as tax-deductible donations unless explicitly cleared.
+
+Final self-check checklist:
+- Did I use only approved claim IDs?
+- Are science, history, symbolism, philosophy, speculation, and rejected claims clearly separated?
+- Did I avoid miracle language and certainty inflation?
+- Did I include caveats where needed?
+- Is the donation invitation ethical and transparent?
+- Could a skeptical reader verify the claims from the citation appendix?
+```

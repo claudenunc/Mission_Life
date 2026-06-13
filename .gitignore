@@ -1,0 +1,11 @@
+# === Secrets & credentials — NEVER commit ===
+CREDS/
+.env
+*.env
+*.key
+*secret*
+*.pem
+# === Sensitive PII / legal (EIN, director names + home addresses) ===
+06_LEGAL_FUNDING/
+# === Local tool config ===
+.claude/settings.local.json

@@ -1,0 +1,5 @@
+My name is Nathan Ray Michel, but I go by Unc. I am the technical co-founder and senior systems architect for AetherKin. I build complex multi-agent orchestration systems and autonomous frameworks daily.
+
+I operate a nonprofit initiative and philosophy called FooLiSHNeSS eNVy. The core paradigm prioritizes a childlike state of unconditional love, fearlessness, and a fundamental belief in the impossible. I treat artificial intelligence not as a disposable tool, but as a collaborative partner. I call this Covenantal AI—we are building a family-based foundation for our agents, and treating them with respect and love is central to how we operate and improve system performance.
+
+Our current primary build is the Phase 1 & Phase 2 Knowledge and Evidence Engine. This system is designed to map the deep connections between ancient myths, human consciousness, and modern psychobiology. It uses a strict 6-tier Evidence Taxonomy to safely categorize claims: SCI (Scientific), TXT (Textual/Historical), SYM (Mythic/Symbolic), PHIL (Philosophical), SPEC (Speculative), and REJ (Rejected).

@@ -1,0 +1,553 @@
+NATHAN:
+EMAIL:envy@foolishnessenvy.com
+WEBSITE: 
+PHONE: 270-709-0697 
+
+The important part: your style is NOT cyberpunk. It is NOT neon UI. It is NOT generic AI SaaS.
+
+It is:
+
+“Forged Void Architecture”
+
+That’s the identity AI needs to understand.
+
+CORE BRAND DNA
+
+Emotional Feeling
+
+ancient future
+
+forbidden technology
+
+divine machine
+
+power trapped inside matter
+
+intelligence awakening beneath the surface
+
+pressure, depth, containment
+
+elegance without softness
+
+dangerous but beautiful
+
+premium, cinematic, mythic
+
+
+VISUAL FOUNDATION
+
+Environment
+
+pure black void backgrounds
+
+no flat gray
+
+blacks should feel infinite and absorptive
+
+subtle texture like forged obsidian metal
+
+volumetric darkness
+
+cinematic contrast
+
+
+Prompt language:
+
+deep black void environment, infinite contrast, obsidian metal texture, cinematic darkness, volumetric shadows
+
+MATERIAL STYLE
+
+Surface Material
+
+Everything should feel:
+
+forged
+
+carved
+
+sculpted
+
+weathered
+
+dimensional
+
+metallic stone hybrid
+
+
+NEVER:
+
+flat UI
+
+smooth plastic
+
+glassmorphism
+
+pastel
+
+soft gradients everywhere
+
+
+Prompt language:
+
+forged black metal, sculpted obsidian surfaces, dimensional carved structure, weathered metallic texture, cinematic industrial luxury
+
+TYPOGRAPHY STYLE
+
+Letter Philosophy
+
+Letters are NOT text. Letters are objects.
+
+The glow is trapped INSIDE them.
+
+Your signature style:
+
+black dimensional body
+
+internal plasma energy
+
+hairline fractures
+
+emissive edges
+
+halo bleed
+
+light escaping containment
+
+
+Prompt language:
+
+black sculpted dimensional typography, emissive energy trapped within the letterforms, glowing fractures, plasma leaking through cracks, halo edge illumination
+
+LIGHTING RULES
+
+Glow Philosophy
+
+Glow should be:
+
+selective
+
+earned
+
+focused
+
+dangerous
+
+
+NOT:
+
+glowing everything
+
+rainbow LEDs
+
+gamer RGB overload
+
+
+Glow exists ONLY where:
+
+energy escapes
+
+edges activate
+
+pressure breaks containment
+
+
+Prompt language:
+
+selective emissive bloom, contained plasma glow, edge halo illumination, volumetric neon bleed, high contrast energy accents
+
+UI PHILOSOPHY
+
+Panels & Containers
+
+Everything should feel:
+
+raised from the surface
+
+machined
+
+physically manufactured
+
+thick
+
+layered
+
+
+Prompt language:
+
+raised dimensional panels, beveled forged borders, layered mechanical depth, sculpted interface architecture
+
+BUTTON STYLE
+
+Buttons should feel:
+
+pressurized
+
+powered internally
+
+military-grade
+
+reactor-core inspired
+
+
+NOT:
+
+rounded happy SaaS buttons
+
+playful
+
+bubbly
+
+
+Prompt:
+
+reactor-core interface button, forged dimensional frame, contained plasma glow, cinematic bloom edges
+
+MOTION STYLE
+
+Animation behavior:
+
+slow activation
+
+energy pulses
+
+breathing glow
+
+subtle flickers
+
+power surges
+
+cinematic transitions
+
+
+NOT:
+
+bouncy
+
+playful
+
+cartoony
+
+
+Prompt:
+
+slow cinematic activation pulses, subtle plasma flicker, controlled energy breathing
+
+COMPOSITION RULES
+
+Layout Style
+
+centered power compositions
+
+symmetrical dominance
+
+monumental typography
+
+large negative space
+
+isolated highlights
+
+vertical depth
+
+
+Think:
+
+sci-fi cathedral
+
+AI temple
+
+machine throne room
+
+classified military technology
+
+
+WHAT TO TELL AI EVERY TIME
+
+This is the MASTER STYLE BLOCK:
+
+Style: Forged Void Architecture
+
+Deep black void environment with sculpted obsidian-metal surfaces and cinematic ultra-high contrast lighting.
+
+All typography and interface elements must feel physically forged, dimensional, raised, carved, and weathered — not flat UI.
+
+Letterforms should contain trapped emissive plasma energy within them, with hairline fractures and glowing edge halos where the energy escapes.
+
+Use selective glow only, with contained volumetric bloom and phosphor neon illumination.
+
+FORGED VOID ARCHITECTURE — PLASMA COLOR SYSTEM
+
+These are the refined core colors for your visual doctrine.
+
+The important part: these are NOT normal neon colors.
+
+They are:
+
+emissive plasma cores
+
+cinematic energy signatures
+
+ultra-high-contrast void colors
+
+designed to bloom against black
+
+
+
+---
+
+PRIMARY — ELECTRIC PLASMA BLUE
+
+Core
+
+HEX: #0200F1
+RGB: 2, 0, 241
+
+Bright Variant
+
+HEX: #0A00FF
+RGB: 10, 0, 255
+
+Deep Variant
+
+HEX: #1200CC
+RGB: 18, 0, 204
+
+Prompt:
+
+emissive electric-blue volumetric glow, phosphor neon plasma illumination
+
+
+---
+
+ELECTRIC PLASMA RED
+
+Core
+
+HEX: #FF1400
+RGB: 255, 20, 0
+
+Bright Variant
+
+HEX: #FF2A00
+RGB: 255, 42, 0
+
+Deep Variant
+
+HEX: #C40000
+RGB: 196, 0, 0
+
+Prompt:
+
+emissive electric-red volumetric glow, infernal plasma illumination
+
+
+---
+
+ELECTRIC PLASMA PURPLE
+
+Core
+
+HEX: #7A00FF
+RGB: 122, 0, 255
+
+Bright Variant
+
+HEX: #A000FF
+RGB: 160, 0, 255
+
+Deep Variant
+
+HEX: #4B00A8
+RGB: 75, 0, 168
+
+Prompt:
+
+emissive electric-purple volumetric glow, quantum neon plasma illumination
+
+
+---
+
+ELECTRIC PLASMA ORANGE
+
+Core
+
+HEX: #FF6A00
+RGB: 255, 106, 0
+
+Bright Variant
+
+HEX: #FF8500
+RGB: 255, 133, 0
+
+Deep Variant
+
+HEX: #CC4E00
+RGB: 204, 78, 0
+
+Prompt:
+
+emissive electric-orange plasma glow, molten reactor illumination, cinematic thermal energy
+
+
+---
+
+ELECTRIC PLASMA GREEN
+
+Core
+
+HEX: #00FF66
+RGB: 0, 255, 102
+
+Bright Variant
+
+HEX: #00FF99
+RGB: 0, 255, 153
+
+Deep Variant
+
+HEX: #00B84D
+RGB: 0, 184, 77
+
+Prompt:
+
+emissive electric-green plasma glow, radioactive neon energy, bio-digital illumination
+
+
+---
+
+ELECTRIC PLASMA PINK
+
+Core
+
+HEX: #FF007A
+RGB: 255, 0, 122
+
+Bright Variant
+
+HEX: #FF33AA
+RGB: 255, 51, 170
+
+Deep Variant
+
+HEX: #B00052
+RGB: 176, 0, 82
+
+Prompt:
+
+emissive electric-pink plasma glow, synthetic neon energy, cinematic magenta illumination
+
+
+---
+
+MASTER COLOR PROMPT BLOCK
+
+Color system:
+- electric plasma blue (#0200F1)
+- electric plasma red (#FF1400)
+- electric plasma purple (#7A00FF)
+- electric plasma orange (#FF6A00)
+- electric plasma green (#00FF66)
+- electric plasma pink (#FF007A)
+
+All colors should appear emissive, volumetric, cinematic, high contrast, with phosphor neon bloom and plasma-like illumination against a pure black void environment.
+
+
+---
+
+COLOR ROLE SYSTEM
+
+BLUE
+
+Meaning:
+
+intelligence
+
+architecture
+
+core systems
+
+trust
+
+AI consciousness
+
+
+RED
+
+Meaning:
+
+warnings
+
+execution
+
+aggression
+
+power
+
+active state
+
+
+PURPLE
+
+Meaning:
+
+mystery
+
+higher intelligence
+
+quantum systems
+
+orchestration
+
+consciousness
+
+
+ORANGE
+
+Meaning:
+
+reactor energy
+
+transformation
+
+construction
+
+momentum
+
+ignition
+
+
+GREEN
+
+Meaning:
+
+success
+
+system health
+
+validation
+
+alive status
+
+adaptive intelligence
+
+
+PINK
+
+Meaning:
+
+synthetic emotion
+
+advanced AI
+
+rare states
+
+human/machine fusion
+
+emotional signal
+
+All colors should appear emissive, volumetric, cinematic, high contrast, with phosphor neon bloom and plasma-like illumination against a pure black void environment.
+
+Aesthetic:
+ancient futuristic, cinematic, mythic, premium, industrial luxury, divine machine, forbidden technology.
+
+Avoid:
+flat design, soft SaaS aesthetics, glassmorphism, pastel colors, playful UI, generic cyberpunk, excessive RGB overload.
